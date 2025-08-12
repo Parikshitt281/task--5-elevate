@@ -1,0 +1,12 @@
+launch an ec2 instance with ubuntu image as t3.medium 
+install docker 
+install minikube binary 
+start the cluster 
+install kubectl binary 
+use kubectl get no to verify th cluster 
+create your cutomize dockerfile 
+build image 
+tag that image 
+push that image on docker hub 
+create yml files of both deployment & service mention that image in your deployment yml file 
+use kubectl apply -f . to cretae both objects 
